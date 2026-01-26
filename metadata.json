@@ -1,0 +1,5 @@
+{
+  "name": "Morphing Particle Sphere",
+  "description": "A visual experiment where a sphere of rapid particles morphs into user-defined text, featuring interactive mouse repulsion.",
+  "requestFramePermissions": []
+}
