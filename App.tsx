@@ -38,9 +38,14 @@ const App: React.FC = () => {
           className="flex flex-col gap-3 bg-slate-800/80 backdrop-blur-md p-6 rounded-2xl border border-slate-700 shadow-2xl transition-all duration-500 hover:border-cyan-500/50"
         >
           <div className="flex justify-between items-center mb-1">
-            <h1 className="text-cyan-400 text-xs font-bold uppercase tracking-widest">
-              Particle Controller
-            </h1>
+            <div>
+              <h1 className="text-cyan-400 text-xs font-bold uppercase tracking-widest">
+                Particle Controller
+              </h1>
+              <p className="text-slate-500 text-xs">
+                Hover over the particles to interact.
+              </p>
+            </div>
             <span className="text-slate-500 text-[10px] uppercase tracking-wider">
               Status: {mode}
             </span>
@@ -79,7 +84,7 @@ const App: React.FC = () => {
 
         <div className="mt-6 text-center">
           <p className="text-slate-500 text-xs">
-            Hover over the particles to interact.
+            Made by <span><a href="https://ivanthedev.pro" target="_blank">Ivan the Dev</a></span>
           </p>
         </div>
       </div>
